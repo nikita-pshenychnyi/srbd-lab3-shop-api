@@ -22,6 +22,12 @@ Back-end REST API для бази даних **Shop** (MS SQL Server), ство�
    ```
 4. Відкрити http://localhost:5132/swagger
 
+## Приклади запитів у Swagger
+
+- `GET /api/goods/1` - товар «Молоко» з відділом і всіма продажами;
+- `POST /api/sales` з тілом `{ "goodId": 3, "checkNo": 9, "quantity": 1 }` - виклик процедури `usr_ins_sale`;
+- `POST /api/goods/reduce-price` з тілом `{ "percent": 60, "minSum": 500 }` - помилка з процедури, код 400.
+
 ## Ендпоінти
 
 | Метод | Шлях | Що робить |
